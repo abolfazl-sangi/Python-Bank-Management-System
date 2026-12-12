@@ -8,6 +8,10 @@ This project is a basic bank management system that allows users to manage custo
 
 It was developed as a Python programming project to practice programming fundamentals, data management, and working with databases.
 
+## Screenshot
+
+![Bank Management System Menu](bank-menu.png)
+
 ## Features
 
 - Open a new bank account
