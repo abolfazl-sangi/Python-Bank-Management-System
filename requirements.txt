@@ -1,0 +1,4 @@
+# Required Python libraries for this project
+
+# Database library used to store and manage customer information
+tinydb
