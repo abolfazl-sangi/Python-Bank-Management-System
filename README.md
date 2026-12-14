@@ -1,4 +1,4 @@
-# Python Bank Management System
+## Python Bank Management System
 
 A simple command-line bank management system developed using Python and TinyDB.
 
